@@ -1,0 +1,2 @@
+Welcome to the Portfolio-FrontEnd wiki!
+esta es una  de las multiples versiones creadas a partir del armado del frontend del portfolio en angular, un error aparecio al vincular el repositorio remoto al local ya que desde la pc realice varios cambios accidentales que llevaron a rearmar varias veces el file. y desde github se negaba a tomar los cambios, la subida de datos correspndiente al dia 22/08 es la tercera , y a partir de esta se trabajara con suerte hasta finalizar el modulo 3. 
